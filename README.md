@@ -1,11 +1,11 @@
 # sync-action
 
 This repo contains a GitHub Action that syncs `main` branch code into
-Superblocks DBFS by running the `superblocks sync` CLI command.
+Prod AI DBFS by running the `superblocks sync` CLI command.
 
 ## Description
 
-Sync Superblocks app snapshots from Git `main` into DBFS and create a `main`
+Sync Prod AI app snapshots from Git `main` into DBFS and create a `main`
 `application_commit`.
 
 ## Usage
@@ -42,11 +42,11 @@ jobs:
 
 | INPUT | TYPE | REQUIRED | DEFAULT | DESCRIPTION |
 | --- | --- | --- | --- | --- |
-| token | string | true |  | Superblocks access token used by CLI auth |
-| domain | string | false | `"app.superblocks.com"` | Superblocks domain (host or full URL) |
+| token | string | true |  | Prod AI access token used by CLI auth |
+| domain | string | false | `"app.superblocks.com"` | Prod AI domain (host or full URL) |
 | path | string | false | `"."` | Relative path from repo root to sync root |
 | sha | string | false | `"HEAD"` | Git SHA to sync from `main` snapshot |
-| cli_version | string | false | `"beta"` | Superblocks CLI version to install |
+| cli_version | string | false | `"beta"` | Prod AI CLI version to install |
 
 ## Outputs
 

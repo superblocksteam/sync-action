@@ -1,11 +1,11 @@
-name: "Superblocks Sync"
-description: "Sync main branch app snapshots into Superblocks DBFS"
+name: "Prod AI Sync"
+description: "Sync main branch app snapshots into Prod AI DBFS"
 inputs:
   token:
-    description: "The Superblocks access token to use"
+    description: "The Prod AI access token to use"
     required: true
   domain:
-    description: "The Superblocks domain where resources are hosted"
+    description: "The Prod AI domain where resources are hosted"
     default: "app.superblocks.com"
   path:
     description: "The relative path from repo root to the sync root directory."
@@ -14,7 +14,7 @@ inputs:
     description: "Commit SHA to sync (defaults to HEAD)."
     default: "HEAD"
   cli_version:
-    description: "Superblocks CLI version to install."
+    description: "Prod AI CLI version to install."
     default: "beta"
 
 runs:

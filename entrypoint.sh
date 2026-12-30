@@ -27,11 +27,11 @@ fi
 
 git config --global --add safe.directory "${REPO_DIR}"
 
-printf "Installing Superblocks CLI (%s)...\n" "${SUPERBLOCKS_CLI_VERSION}"
+printf "Installing Prod AI CLI (%s)...\n" "${SUPERBLOCKS_CLI_VERSION}"
 npm install -g @superblocksteam/cli@"${SUPERBLOCKS_CLI_VERSION}"
 superblocks --version
 
-printf "\nLogging in to Superblocks...\n"
+printf "\nLogging in to Prod AI...\n"
 superblocks config set domain "${SUPERBLOCKS_DOMAIN}"
 superblocks login -t "${SUPERBLOCKS_TOKEN}"
 
