@@ -11,7 +11,7 @@ Sync Prod AI app snapshots from Git `main` into DBFS and create a `main`
 ## Usage
 
 ```yaml
-name: Sync Superblocks DBFS on merge to main
+name: Sync Prod AI DBFS on merge to main
 
 on:
   pull_request:
